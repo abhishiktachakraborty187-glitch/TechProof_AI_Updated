@@ -1,0 +1,40 @@
+
+{
+    "name": "Sample Student",
+    "education": {
+        "degree": "B.Tech",
+        "branch": "Computer Science and Engineering",
+        "year": "3rd Year"
+    },
+    "target_role": "Machine Learning Intern",
+    "skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Pandas",
+        "Scikit-learn"
+    ],
+    "professional_summary": "I am a computer science student interested in artificial intelligence and machine learning.",
+    "projects": [
+        {
+            "title": "Sentiment Analysis",
+            "description": "I made a project using Python to analyse the sentiment of text.",
+            "technologies": [
+                "Python",
+                "RoBERTa"
+            ]
+        },
+        {
+            "title": "Student Performance Prediction",
+            "description": "I used machine learning to predict student performance.",
+            "technologies": [
+                "Python",
+                "Pandas",
+                "Scikit-learn"
+            ]
+        }
+    ],
+    "internships": [],
+    "certifications": [],
+    "achievements": []
+}
