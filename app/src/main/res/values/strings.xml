@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">TechProof AI</string>
+    <string name="brand_tagline">Career Profile &amp; CV Builder</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_preview">Preview</string>
+    <string name="nav_ats">ATS Score</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_badge">CAREER INTELLIGENCE</string>
+    <string name="welcome_title">Build a CV that earns every interview</string>
+    <string name="welcome_subtitle">Structure your academic credentials, verified projects, and experience in one calm, recruiter-ready workspace with live ATS readiness scoring.</string>
+    <string name="welcome_cta_primary">Start Building CV</string>
+    <string name="welcome_cta_secondary">Open Dashboard</string>
+    <string name="welcome_feature_1_title">Structured Sections</string>
+    <string name="welcome_feature_1_desc">Guided forms with real-time validation across all career milestones.</string>
+    <string name="welcome_feature_2_title">Live ATS Insights</string>
+    <string name="welcome_feature_2_desc">Deterministic readiness scoring built directly from what you enter.</string>
+    <string name="welcome_feature_3_title">Executive Preview</string>
+    <string name="welcome_feature_3_desc">Clean, corporate Blue-Teal templates ready to share or copy.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_header_title">Career Workspace</string>
+    <string name="dashboard_header_subtitle">Track your CV progress and readiness score at a glance.</string>
+    <string name="dashboard_continue_cta">Continue Editing</string>
+    <string name="dashboard_preview_cta">Preview CV</string>
+    <string name="dashboard_completion_label">CV Completion</string>
+    <string name="dashboard_sections_title">CV Sections</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_incomplete">Incomplete</string>
+
+    <!-- Sections -->
+    <string name="section_personal">Personal Info</string>
+    <string name="section_education">Education</string>
+    <string name="section_skills">Skills</string>
+    <string name="section_projects">Projects</string>
+    <string name="section_experience">Experience</string>
+    <string name="section_achievements">Achievements</string>
+
+    <string name="section_personal_full">Personal Information</string>
+    <string name="section_education_full">Education Background</string>
+    <string name="section_skills_full">Skills &amp; Competencies</string>
+    <string name="section_projects_full">Key Projects</string>
+    <string name="section_experience_full">Internships &amp; Experience</string>
+    <string name="section_achievements_full">Achievements &amp; Certifications</string>
+
+    <!-- Actions -->
+    <string name="action_add_education">Add Education</string>
+    <string name="action_add_project">Add Project</string>
+    <string name="action_add_experience">Add Experience</string>
+    <string name="action_add_achievement">Add Certification or Achievement</string>
+    <string name="action_add_skill">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_next">Next</string>
+    <string name="action_share_cv">Share</string>
+    <string name="action_copy_cv">Copy</string>
+    <string name="action_pick_date">Select Date</string>
+    <string name="action_fix_section">Improve</string>
+    <string name="action_clear_draft">Clear Draft</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_brand_logo">TechProof AI logo</string>
+    <string name="cd_welcome_banner">Abstract corporate CV workspace illustration</string>
+    <string name="cd_empty_cv">Clean resume outline illustration</string>
+    <string name="cd_pick_dob">Open calendar picker for date of birth</string>
+    <string name="cd_back_welcome">Return to welcome screen</string>
+</resources>

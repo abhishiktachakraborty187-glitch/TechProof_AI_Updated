@@ -1,0 +1,6 @@
+{
+  "name": "TechProof AI",
+  "description": "Professional Blue-Deep Teal AI-powered CV builder and ATS readiness tracker for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

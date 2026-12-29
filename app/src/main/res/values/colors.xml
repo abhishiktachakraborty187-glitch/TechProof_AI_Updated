@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_deep_teal">#FF174F62</color>
+    <color name="brand_navy_teal">#FF123B50</color>
+    <color name="brand_background">#FFF7FAFC</color>
+    <color name="ic_launcher_bg">#FF155265</color>
+</resources>
